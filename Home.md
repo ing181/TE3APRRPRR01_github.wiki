@@ -15,7 +15,8 @@ Att jobba i **Linuxmiljö** är väldigt trevligt och jag hjälper gärna till o
 Jag kommer att utgå ifrån upplägget i  [W3Scools](https://www.w3schools.com/cpp/) C++ resurs. <br><br>
 Det finns en gratis [pdf-bok](https://drive.google.com/drive/folders/1TE2LhNgyS1osoCbIW8I27yWaD6Gmu9yN), Morgan Augustsson, på Google Drive i kursens mapp "Delad kursmapp TE3APRRPRR01".<br><br>
 En bra resurs är också Jan Ekholms webbaserade och fritt tillgängliga [lärobok](http://bin.ceicer.com/C++JanEkholm/book1.html)<br><br>
-Och kanske bäst av allt [W3Scools](https://www.w3schools.com/cpp/) C++ resurs.
+Och kanske bäst av allt [W3Scools](https://www.w3schools.com/cpp/) C++ resurs.<br><br>
+Teckentabell (Finns fler att välja på. Sök på ASCCI table eller UNICODE table.)
 
 ### Om git <br>
 git är ett versionshanteringssystem. Tänk så här: Du sitter och skriver kod och vill "frysa" koden. Du kan när som helst gå tillbaka till en "fryst" tidpunkt. Antingen för att börja om där eller för att hämta en kodsnutt som fungerade bättre vid en viss tidpunkt. Github, Gitlab med flera webbplatser erbjuder webbaserad git. Det finns både gratistjänster och betalvarianter. Gratistjänsterna räcker långt. I den här kursen kommer jag att "frysa" koden vi skriver efter varje lektion. 
