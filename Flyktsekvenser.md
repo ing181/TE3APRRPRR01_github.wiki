@@ -5,6 +5,6 @@ EX:<br>
 `cout << "Hej på dig världen!"; // Utskrift Hej på dig världen!"Dubbelfnuttarna skrivs inte ut`<br> 
 För att skriva ut en "dubbelfnutt" använder vi \ (backslash) för att tala om att dubbelsnutten INTE är ett specialtecken utan ska skrivas ut som ett vanligt tecken.<br>
 EX:<br>
-cout "\"Hej på dig världen!\""; // Utskrift: "Hej på dig världen!"<br>
+cout << "&bsol;"Hej på dig världen!&bsol;""; // Utskrift: "Hej på dig världen!"<br>
 Samma sak med andra specialtecken.<br>
 [Escape Sequence](https://www.austincc.edu/rickster/COSC1320/handouts/escchar.htm)<br>
