@@ -12,6 +12,6 @@ Samma sak med andra specialtecken.<br>
 2. Den talar om att nästa tecken ÄR ETT specialtecken<br>
 `cout << "Hejsan\nAlla";`<br>
 Utskrift:<br>
-Hejsan<br>
-Alla<br>
+`Hejsan`<br>
+`Alla`<br>
 Utskriften radbryts vid &bsol;n n är inget vanligt n utan betyder newline (nyrad)<br>
