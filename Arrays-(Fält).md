@@ -5,6 +5,7 @@ EX:<br>
 Tilldelning av värden. Siffran mellan [ och ] anger ett index. Indexeringen börjar med 0.<br>
 EX:<br>
 `falt[0] = -3; // falt, med index 0 tilldelas värdet -3`<br>
+falt tilldelas 10 olika värden<br>
 `for (int i=0; i<10; i++)`<br>
 `{`<br>
      `falt[i] = i;`<br>
