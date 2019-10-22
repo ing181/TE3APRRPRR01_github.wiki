@@ -1,1 +1,1 @@
-Tomt
+Gå till Wiki för [Programmering 1 C++](https://github.com/ing181/Programmering1/wiki)
